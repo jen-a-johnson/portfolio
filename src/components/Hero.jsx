@@ -9,7 +9,7 @@ export default function Hero() {
     }}>
       <div style={{ maxWidth: '1040px', margin: '0 auto', width: '100%' }}>
         <p className="hero-in eyebrow" style={{ animationDelay: '0.05s', marginBottom: '20px' }}>
-          Product Manager · SaaS B2B
+          Customer Outcomes · Product · Enablement
         </p>
         <h1 className="hero-in" style={{
           animationDelay: '0.15s',
@@ -30,8 +30,8 @@ export default function Hero() {
           lineHeight: 1.6,
           letterSpacing: '-0.01em',
         }}>
-          I build systems, automate the friction out of how teams work,
-          and make sure everyone — technical or not — can keep up.
+          I turn customer friction into fixes, connect customers to the teams
+          who can help, and make sure everyone can actually use what we ship.
         </p>
         <div className="hero-in" style={{ animationDelay: '0.4s', display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
           <a href="#projects" className="btn btn-primary">

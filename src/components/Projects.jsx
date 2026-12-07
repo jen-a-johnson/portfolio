@@ -34,28 +34,28 @@ const projects = [
     title: 'Escalation Autopilot',
     stat: '7 hrs → 30 min',
     description:
-      'Escalations took 7+ hours and often closed without a fix. I automated documentation across Notion, HubSpot, and Linear with Claude Code MCPs.',
+      'Customer escalations took 7+ hours and often closed without a fix. I automated the handoff between support, CRM, and engineering.',
     tags: ['Claude Code', 'MCP', 'Notion', 'HubSpot', 'Linear'],
-  },
-  {
-    title: 'Product Intelligence Hub',
-    stat: '6 days → 2 hrs',
-    description:
-      'Discovery meant days of call reviews and chasing teams for context. I unified Pendo, Avoma, HubSpot, Slack, and Linear into one analysis layer.',
-    tags: ['Pendo', 'Avoma', 'HubSpot', 'Slack', 'Linear'],
   },
   {
     title: 'Customer Pulse Dashboard',
     stat: 'C-suite visibility',
     description:
-      'A live view of agent tone, performance, and customer sentiment for the Chief Customer Officer, built from support ticket data.',
+      'A live view of customer sentiment and support quality for the Chief Customer Officer, so at-risk accounts surface early.',
     tags: ['Dashboard', 'Sentiment Analysis', 'Support Data'],
+  },
+  {
+    title: 'Product Intelligence Hub',
+    stat: '6 days → 2 hrs',
+    description:
+      'Customer feedback was spread across calls, CRM, and tickets. I unified usage, call, and request data so feature asks reach product fast.',
+    tags: ['Pendo', 'Avoma', 'HubSpot', 'Slack', 'Linear'],
   },
   {
     title: 'AI Fluency Program',
     stat: 'Team-wide',
     description:
-      'Taught my team to use Claude daily, from codebase review to feature specs, so they move faster without waiting on engineering.',
+      'Built training and onboarding so non-technical teammates use Claude daily, from answering technical questions to writing specs.',
     tags: ['Claude', 'AI Enablement', 'Team Training', 'Feature Speccing'],
   },
 ]
@@ -124,7 +124,7 @@ export default function Projects() {
         <Reveal>
           <p className="eyebrow">Work</p>
           <h2 className="section-title">Selected projects</h2>
-          <GroupLabel>AI enablement</GroupLabel>
+          <GroupLabel>Customer outcomes</GroupLabel>
         </Reveal>
         <div style={grid}>
           {projects.map((project, i) => (

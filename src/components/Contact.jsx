@@ -14,7 +14,7 @@ export default function Contact() {
             marginBottom: '36px',
             lineHeight: 1.7,
           }}>
-            Interested in working together or just want to talk AI and product? My inbox is open.
+            Want to talk customers, product, or AI? My inbox is open.
           </p>
           <div style={{ display: 'flex', gap: '12px', flexWrap: 'wrap' }}>
             <a href="mailto:jagfaris@icloud.com" className="btn btn-primary">

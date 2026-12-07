@@ -1,13 +1,14 @@
 import Reveal from './Reveal'
 
 const skills = [
-  'AI / LLM Integration',
-  'Prompt Engineering',
-  'Workflow Automation',
-  'Cross-tool Integration',
-  'Product Strategy',
-  'Team Enablement',
+  'Escalation Management',
   'Customer Insights',
+  'Adoption & Enablement',
+  'Stakeholder Reporting',
+  'Cross-functional Coordination',
+  'Workflow Automation',
+  'AI / LLM Integration',
+  'HubSpot · Linear · Pendo',
 ]
 
 export default function About() {
@@ -16,7 +17,7 @@ export default function About() {
       <div className="section-container">
         <Reveal>
           <p className="eyebrow">About</p>
-          <h2 className="section-title">A generalist who builds.</h2>
+          <h2 className="section-title">Close to the customer.</h2>
         </Reveal>
         <div style={{
           display: 'grid',
@@ -26,15 +27,13 @@ export default function About() {
         }}>
           <Reveal>
             <p style={{ color: 'var(--text-muted)', marginBottom: '20px', fontSize: '1.05rem', lineHeight: 1.8 }}>
-              I&apos;m a Product Manager in the SaaS B2B space,
-              where I do a lot more than manage a roadmap. I build systems. I find the friction in how teams work,
-              then design and automate my way out of it — connecting tools, integrating AI, and shipping solutions
-              that actually stick.
+              I&apos;m a Product Manager in B2B SaaS, and most of my work starts with customers: escalations,
+              feedback, usage data, and the conversations behind them. I get support, sales, and engineering
+              working from the same picture, then fix the process so problems get solved, not just closed.
             </p>
             <p style={{ color: 'var(--text-muted)', fontSize: '1.05rem', lineHeight: 1.8 }}>
-              I&apos;m also the person who makes sure the whole team can keep up. I teach non-technical colleagues
-              how to use AI as a real part of their workflow — not as a gimmick, but as leverage. I&apos;m curious,
-              I build fast, and I care about impact you can measure.
+              I also lead enablement. I learn new tools quickly, then teach people with and without a technical
+              background to use them in their daily work. I follow through, and I care about results you can measure.
             </p>
           </Reveal>
 
